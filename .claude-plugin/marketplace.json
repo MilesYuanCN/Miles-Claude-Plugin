@@ -1,0 +1,19 @@
+{
+  "name": "zebra-mobile-marketplace",
+  "owner": {
+    "name": "Zebra Mobile Team",
+    "email": "mobile@zebra.com"
+  },
+  "metadata": {
+    "description": "斑马移动端 Claude Code 插件集合",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "zebra-mobile",
+      "source": "./plugins/zebra-mobile",
+      "description": "斑马移动端开发插件，提供构建、运行、代码审查等功能",
+      "version": "1.0.0"
+    }
+  ]
+}
