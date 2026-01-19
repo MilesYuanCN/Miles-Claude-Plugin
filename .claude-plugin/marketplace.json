@@ -10,10 +10,40 @@
   },
   "plugins": [
     {
-      "name": "mobile-common",
-      "source": "./plugins/mobile-common",
-      "description": "斑马移动端开发插件，提供构建、运行、代码审查等功能",
+      "name": "dev-common",
+      "source": "./plugins/dev-common",
+      "description": "通用开发能力，公共工具和基础设施",
       "version": "1.0.0"
+    },
+    {
+      "name": "dev-ios",
+      "source": "./plugins/dev-ios",
+      "description": "iOS 原生开发插件",
+      "version": "0.1.0"
+    },
+    {
+      "name": "dev-android",
+      "source": "./plugins/dev-android",
+      "description": "Android 原生开发插件",
+      "version": "0.1.0"
+    },
+    {
+      "name": "dev-flutter",
+      "source": "./plugins/dev-flutter",
+      "description": "Flutter 跨平台开发插件",
+      "version": "0.1.0"
+    },
+    {
+      "name": "dev-harmony",
+      "source": "./plugins/dev-harmony",
+      "description": "鸿蒙 HarmonyOS 开发插件",
+      "version": "0.1.0"
+    },
+    {
+      "name": "dev-web",
+      "source": "./plugins/dev-web",
+      "description": "Web 前后台开发插件",
+      "version": "0.1.0"
     }
   ]
 }
