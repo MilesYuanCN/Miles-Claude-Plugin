@@ -10,7 +10,18 @@
   "license": "MIT",
   "keywords": ["zebra", "mobile", "react-native", "flutter", "android", "ios"],
   "commands": "./commands/",
-  "agents": "./agents/",
+  "agents": [
+    {
+      "name": "code-reviewer",
+      "description": "斑马移动端代码审查专家，专注于移动端开发最佳实践",
+      "prompt": "./agents/code-reviewer.md"
+    },
+    {
+      "name": "performance-analyzer",
+      "description": "斑马移动端性能分析专家，专注于应用性能优化",
+      "prompt": "./agents/performance-analyzer.md"
+    }
+  ],
   "skills": "./skills/",
   "hooks": "./hooks/hooks.json",
   "mcpServers": "./.mcp.json"
