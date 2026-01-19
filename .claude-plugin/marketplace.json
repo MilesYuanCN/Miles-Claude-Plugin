@@ -10,8 +10,8 @@
   },
   "plugins": [
     {
-      "name": "zebra-mobile",
-      "source": "./plugins/zebra-mobile",
+      "name": "mobile-common",
+      "source": "./plugins/mobile-common",
       "description": "斑马移动端开发插件，提供构建、运行、代码审查等功能",
       "version": "1.0.0"
     }
