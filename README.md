@@ -6,7 +6,7 @@
 
 ```bash
 # 添加 marketplace
-claude plugin marketplace add https://gitlab-ee.zhenguanyu.com/mobdev/zebra-mobile-plugin.git
+claude plugin marketplace add git@gitlab-ee.zhenguanyu.com:mobdev/zebra-mobile-plugin.git
 
 # 安装插件
 claude plugin install mobile-common
