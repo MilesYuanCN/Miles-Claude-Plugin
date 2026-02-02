@@ -5,16 +5,5 @@
   "author": {
     "name": "Zebra Mobile Team",
     "email": "mobile@zebra.com"
-  },
-  "repository": "https://gitlab-ee.zhenguanyu.com/mobdev/zebra-mobile-plugin",
-  "license": "MIT",
-  "keywords": ["zebra", "mobile", "react-native", "flutter", "android", "ios"],
-  "commands": "./commands/",
-  "agents": [
-    "./agents/code-reviewer.md",
-    "./agents/performance-analyzer.md"
-  ],
-  "skills": "./skills/",
-  "hooks": "./hooks/hooks.json",
-  "mcpServers": "./.mcp.json"
+  }
 }
