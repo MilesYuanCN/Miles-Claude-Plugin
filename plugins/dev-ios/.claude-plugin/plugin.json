@@ -1,0 +1,9 @@
+{
+  "name": "dev-ios",
+  "version": "1.0.0",
+  "description": "iOS 开发能力插件，提供 iOS 专属工具和工作流",
+  "author": {
+    "name": "Zebra Mobile Team",
+    "email": "mobile@zebra.com"
+  }
+}
