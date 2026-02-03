@@ -1,6 +1,6 @@
 ---
-name: kconan-tool
-description: 使用 conanTool CLI 进行斑马客户端排查。用于用户提到"获取验证码"、"查询用户信息"、"日志回捞"、"下载用户日志"、"查看用户日志"、"验证 App Store 收据"，或需要排查用户问题、获取用户数据、回捞日志时。
+name: conan-tool
+description: 使用 conanTool CLI 进行斑马客户端问题排查，支持获取验证码、查询用户信息、日志回捞和下载。当用户提到 "conan"、"conanTool"、"获取验证码"、"sms 验证码"、"查询用户信息"、"user 查询"、"日志回捞"、"mqtt 回捞"、"下载用户日志"、"userlog"、"查看用户日志"，或需要排查斑马客户端问题时使用。
 ---
 
 # Conan Tool (conanTool) 技能
@@ -23,8 +23,10 @@ uv tool upgrade conantool
 
 ### 验证安装
 
+安装后会提供 `conan` 命令（注意：包名是 `conantool`，但二进制文件名是 `conan`）：
+
 ```bash
-which conan
+conan --help
 ```
 
 ## 任务识别与命令选择
@@ -38,7 +40,6 @@ which conan
 | 日志回捞、创建回捞请求 | `mqtt` | 创建或查看日志回捞记录 |
 | 下载日志、用户日志 | `userlog` | 下载用户上传或回捞的日志文件 |
 | 登录授权、获取 Cookie | `auth` | 打开 Chrome 触发登录授权 |
-| 验证收据、App Store 收据 | `production`/`sandbox` | 验证剪切板中的收据 |
 
 ## 命令使用
 
@@ -128,15 +129,6 @@ auth
 ```
 
 打开 Chrome 访问 gerrit.zhenguanyu.com，触发登录授权获取 Cookie。
-
-### production/sandbox - 验证收据
-
-```bash
-production  # 验证生产环境收据
-sandbox     # 验证沙盒环境收据
-```
-
-验证剪切板中的 App Store 收据。
 
 ## 执行流程
 
