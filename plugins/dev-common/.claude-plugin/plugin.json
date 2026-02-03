@@ -1,6 +1,6 @@
 {
   "name": "dev-common",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "通用开发能力插件，提供公共工具和基础设施",
   "author": {
     "name": "Zebra Mobile Team",
